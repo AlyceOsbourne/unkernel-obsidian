@@ -1,0 +1,9 @@
+{
+  "id": "unkernel",
+  "name": "unkernel",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Boot a Linux kernel compiled to WebAssembly, in a terminal tab.",
+  "author": "unkernel",
+  "isDesktopOnly": true
+}
